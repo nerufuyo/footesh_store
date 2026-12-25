@@ -1,20 +1,41 @@
-# FOOTESH STORE
-A simple desain for shoes store. 
-I want implement some feature like this:
-1. User interface: The user interface is crucial to the success of your shoe application. It should be easy to navigate, visually appealing, and functional. Consider using high-quality images, animations, and interactive elements to make the app engaging and user-friendly.
+<img src=".github/banner.jpg" alt="Footesh Store as a shoe box label: six pairs, $80 to $150, for men, women and kids" width="100%">
 
-2. Product catalog: Your shoe application should have a robust catalog of shoes that users can browse and search through. Consider including filtering options to allow users to sort shoes by size, color, style, and other attributes. You may also want to include product descriptions, reviews, and pricing information.
+# Footesh Store
 
-3. Shopping cart and checkout: To allow users to purchase shoes, you'll need to include a shopping cart and checkout process. Make sure the shopping cart is easy to access and update, and the checkout process is streamlined and secure.
+| | |
+|---|---|
+| **What's in the box** | A shoe store app UI in Flutter |
+| **Pairs** | 6, from $ 80 to $ 150 |
+| **Colours** | `#232931` `#0CE149` `#FFFFFF` `#393E46` |
+| **Screens** | Onboarding, login, register, home, shoe details |
+| **Data** | Sample data in the app, no backend |
 
-4. User accounts: Including user accounts can provide several benefits, such as allowing users to save their favorite shoes, view their purchase history, and track their orders. You may also want to include social login options to make it easy for users to create an account.
+<img src="./assets/screenshot2.png" alt="Onboarding: most famous brand already here" width="250"> <img src="./assets/screenshot4.png" alt="Login form" width="250"> <img src="./assets/screenshot6.png" alt="Home with special offers and popular shoes" width="250">
 
-5. Push notifications: Push notifications can be an effective way to keep users engaged with your shoe application. You can send notifications about sales, new products, or order updates to keep users informed and encourage them to return to the app.
+## On the shelf
 
-6. Analytics: To understand how users are interacting with your shoe application, you may want to include analytics tools. This can provide insights into user behavior, which can help you make informed decisions about app improvements and marketing strategies.
+| Shoe | Price |
+|---|---:|
+| Nike Air Force 1 | $ 100 |
+| Adidas Superstar | $ 120 |
+| Converse Chuck Taylor All Star | $ 80 |
+| Vans Old Skool | $ 90 |
+| Timberland 6-Inch Premium Boot | $ 150 |
+| Dr. Martens 1460 | $ 130 |
 
-7. Integration with payment gateways: Integrating with payment gateways like PayPal or Stripe will allow users to easily and securely make payments within the app.
+Home puts them under a carousel of special offers and a row of categories. Tap a shoe for the detail page with a photo carousel, a plus and a heart.
 
-*This project not finished yet.
+## Try it on
 
-<img src="./assets/screenshot2.png" width=250> <img src="./assets/screenshot4.png" width=250> <img src="./assets/screenshot6.png" width=250>
+```sh
+flutter pub get
+flutter run
+```
+
+That gives you the three onboarding pages and the login form. The login isn't connected yet, so to go straight to the store set `initialRoute` in `lib/main.dart` to `HomePage.routeName`, or to `BottomNavigationWidget.routeName` for the version with the bottom bar.
+
+## Not in the box yet
+
+Sizes, filters, cart and checkout, accounts, notifications and payments. The detail page shows one sample shoe for all six, and Search, Cart and Profile in the bottom bar are placeholders.
+
+Shoe names belong to their brands. This is not a real store.
